@@ -180,7 +180,7 @@ h3{font-size:var(--t-h3);font-weight:300;line-height:1.18;margin-top:14px;letter
 .plead p{font-size:var(--t-body);color:var(--muted);line-height:1.68}
 .plead p+p{margin-top:20px}
 .cv{border-top:1px solid var(--rule);margin-top:56px}
-.cvrow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr) auto;
+.cvrow{display:grid;grid-template-columns:minmax(0,0.85fr) minmax(0,1.6fr) 116px;
   gap:10px 32px;padding:15px 0;border-bottom:1px solid var(--rule);align-items:baseline}
 .cvrow .r{font-size:var(--t-small);font-weight:500;color:var(--ink);text-wrap:pretty}
 .cvrow .m{font-size:var(--t-small);color:var(--muted);text-wrap:pretty}
@@ -202,6 +202,19 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;margin-top:24px}
   text-transform:uppercase;color:var(--muted)}
 .frow nav{display:flex;gap:4px}
 .frow nav a{display:flex;align-items:center;min-height:44px;padding:0 12px}
+
+
+/* ---------- scroll behaviour (restored from the original site) ---------- */
+.progress{position:fixed;top:0;left:0;right:0;height:2px;background:var(--brass);
+  transform:scaleX(0);transform-origin:left;z-index:30}
+header.top{position:sticky;top:0;z-index:10;background:rgba(244,244,241,.94);
+  backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+section[id],div[id]{scroll-margin-top:84px}
+@media (prefers-reduced-motion: no-preference){
+  body.js [data-reveal]{opacity:0;transform:translateY(16px);
+    transition:opacity .7s cubic-bezier(.2,.7,.3,1),transform .7s cubic-bezier(.2,.7,.3,1)}
+  body.js [data-reveal].in{opacity:1;transform:none}
+}
 
 @media(max-width:980px){
   .g3{grid-template-columns:repeat(2,1fr)}
@@ -226,6 +239,7 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;margin-top:24px}
 </style>
 </head>
 <body id="top">
+<div class="progress" data-progress aria-hidden="true"></div>
 <a class="skip" href="#leistungen">Skip to content</a>
 
 <header class="top">
@@ -242,7 +256,7 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;margin-top:24px}
   </div>
 </header>
 
-<div class="wrap hero">
+<div class="wrap hero" data-reveal>
   <p class="eyebrow">Marcel Springer &middot; Senior Advisor &middot; Munich</p>
   <h1>Strategy is a promise. <i>Execution is the proof.</i></h1>
   <p class="lede">Transformation and performance-improvement programmes with AI-enabled delivery for boards, executive teams and investors. 20+ years of strategy and execution experience: Oliver Wyman, ADAC, Allianz.</p>
@@ -269,7 +283,7 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;margin-top:24px}
   <div class="wrap">
     <p class="eyebrow">Services</p>
 
-    <div style="margin-top:52px">
+    <div style="margin-top:52px" data-reveal>
       <div class="lrow"><span class="n">01</span>
         <h3>Transformation &amp; Carve-out</h3>
         <p>Building and leading transformation, turnaround and separation programmes: target picture, governance, workstream steering, Day-1 readiness. Reference project: the operational and financial split of ADAC into today&rsquo;s three-pillar model (e.&nbsp;V. &ndash; SE &ndash; foundation).</p>
@@ -302,7 +316,7 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;margin-top:24px}
     <h2>Maturity is not who has the tool. <i>It is who can build with it.</i></h2>
     <p class="lede">Three stages, distinguished by where building capability sits. Each stage delivers real value. Only the third compounds, and only if someone owns the maintenance.</p>
 
-    <div class="hgrid g3">
+    <div class="hgrid g3" data-reveal>
       <article>
         <svg class="mark" viewBox="0 0 260 72" aria-hidden="true">
           <g class="link dash"><path d="M130 36 55 12M130 36 90 7M130 36 160 7M130 36 195 12M130 36 25 36M130 36 235 36M130 36 55 60M130 36 90 65M130 36 160 65M130 36 195 60"/></g>
@@ -372,7 +386,7 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;margin-top:24px}
       </article>
     </div>
 
-    <div class="spine">
+    <div class="spine" data-reveal>
       <p class="k">Runs under all three stages</p>
       <p class="t">The central team never goes away. Its job changes.</p>
       <div class="spine3">
@@ -385,7 +399,7 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;margin-top:24px}
       </div>
     </div>
 
-    <div class="rail">
+    <div class="rail" data-reveal>
       <span class="cap">Value resets with every session</span>
       <span class="ln"></span>
       <span class="cap on">Value accumulates as an owned asset base</span>
@@ -403,7 +417,7 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;margin-top:24px}
     <h2>How I work. <i>And what remains when I leave.</i></h2>
     <p class="lede">A track record shows what is possible. This section shows how it runs inside your organisation: who builds, what gets measured, and what remains on the final day.</p>
 
-    <div class="hgrid g3">
+    <div class="hgrid g3" data-reveal>
       <article>
         <svg class="ic" viewBox="0 0 36 36" aria-hidden="true">
           <rect class="g" x="5.5" y="7.5" width="15" height="15"/><rect class="p" x="14" y="16" width="16" height="14"/>
@@ -472,7 +486,7 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;margin-top:24px}
     <p class="eyebrow">Track record: selected by capability</p>
     <h2>Proven in the role, <i>not on a slide.</i></h2>
 
-    <div class="refgroup"><span class="n">01</span><div>
+    <div class="refgroup" data-reveal><span class="n">01</span><div>
       <p class="cat">Transformation &amp; Carve-out</p>
       <div class="ritem"><h4>Split of ADAC into the three-pillar model</h4>
         <p>Project lead for the operational and financial separation into e.&nbsp;V., SE and foundation (Oliver Wyman).</p></div>
@@ -482,7 +496,7 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;margin-top:24px}
         <p>Business development and project delivery under a framework agreement, ongoing since 2024.</p></div>
     </div></div>
 
-    <div class="refgroup"><span class="n">02</span><div>
+    <div class="refgroup" data-reveal><span class="n">02</span><div>
       <p class="cat">AI Transformation &amp; Enablement</p>
       <div class="ritem"><h4>AI-enabled process redesign &amp; decision-maker reporting</h4>
         <p>AI transformation programmes in a corporate environment: process redesign, interactive decision-maker reporting, reusable method libraries.</p></div>
@@ -490,7 +504,7 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;margin-top:24px}
         <p>Hands-on training programmes, skill libraries and working standards; designed and rolled out for international teams within the Allianz group.</p></div>
     </div></div>
 
-    <div class="refgroup"><span class="n">03</span><div>
+    <div class="refgroup" data-reveal><span class="n">03</span><div>
       <p class="cat">M&amp;A &amp; Integration</p>
       <div class="ritem"><h4>Negotiation lead, 51&nbsp;% of ADAC Autoversicherung AG (&gt; &euro;100M)</h4>
         <p>Share transfer from Zurich to Allianz, including leadership of the first post-merger integration phase; +100&nbsp;% sales growth in switching business in the first year.</p></div>
@@ -500,7 +514,7 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;margin-top:24px}
         <p>Several buy- and sell-side transactions (Oliver Wyman); most recently negotiation and deal mandates in energy (GHG-quota trading) and online platforms (2024&ndash;2025).</p></div>
     </div></div>
 
-    <div class="refgroup"><span class="n">04</span><div>
+    <div class="refgroup" data-reveal><span class="n">04</span><div>
       <p class="cat">Organisation &amp; Governance</p>
       <div class="ritem"><h4>Organisational redesign &amp; product strategy</h4>
         <p>For a leading European assistance and travel insurer: account segmentation, cross-functional team structures, steering model; advisory followed by line responsibility (2024&ndash;2026).</p></div>
@@ -512,7 +526,7 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;margin-top:24px}
         <p>Corporate strategy, controlling, accounting, shareholdings management and strategic projects with signing authority; outsourcing contract owner for HR, procurement, finance and tax.</p></div>
     </div></div>
 
-    <div class="refgroup"><span class="n">05</span><div>
+    <div class="refgroup" data-reveal><span class="n">05</span><div>
       <p class="cat">Strategy &amp; New Business Models</p>
       <div class="ritem"><h4>Group strategies: Strategy 2022 &amp; ADAC Strategy 2030</h4>
         <p>Developed the insurance-group Strategy 2022; developed and rolled out the group-wide ADAC Strategy 2030, including brand extension into new ecosystems.</p></div>
@@ -530,7 +544,7 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;margin-top:24px}
 <section class="section" id="profil">
   <div class="wrap">
     <p class="eyebrow">Profile</p>
-    <div class="pgrid">
+    <div class="pgrid" data-reveal>
       <img class="portrait" src="marcel-springer.png" alt="Marcel Springer" width="180" height="180">
       <div>
         <h2>An advisor who has owned the outcome, <i>on both sides of the table.</i></h2>
@@ -541,7 +555,7 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;margin-top:24px}
       </div>
     </div>
 
-    <div class="cv">
+    <div class="cv" data-reveal>
       <div class="cvrow"><span class="r">Independent Senior Advisor</span><span class="m">Munich</span><span class="y">since 2024</span></div>
       <div class="cvrow"><span class="r">Allianz Partners &middot; Travel</span><span class="m">Advisory &amp; line responsibility</span><span class="y">2024&ndash;2026</span></div>
       <div class="cvrow"><span class="r">ADAC e.&nbsp;V.</span><span class="m">Director Membership, Corporate Strategy &amp; Innovation</span><span class="y">2019&ndash;2024</span></div>
@@ -555,7 +569,7 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;margin-top:24px}
 <!-- ================= CONTACT ================= -->
 <section class="section-sm" id="kontakt">
   <div class="wrap">
-    <div class="contact">
+    <div class="contact" data-reveal>
       <div>
         <p class="eyebrow">Contact</p>
         <h2 style="margin-top:16px">Let&rsquo;s talk about <i>your programme.</i></h2>
@@ -586,5 +600,23 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;margin-top:24px}
   </div>
 </footer>
 
+
+<script>
+/* Original site's scroll script, unchanged. */
+(function(){
+  document.body.classList.add('js');
+  var bar=document.querySelector('[data-progress]');
+  if(bar){addEventListener('scroll',function(){var h=document.documentElement,
+    p=h.scrollTop/(h.scrollHeight-h.clientHeight||1);
+    bar.style.transform='scaleX('+p+')';},{passive:true});}
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){
+      if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
+    document.querySelectorAll('[data-reveal]').forEach(function(el){io.observe(el);});
+  }else{
+    document.querySelectorAll('[data-reveal]').forEach(function(el){el.classList.add('in');});
+  }
+})();
+</script>
 </body>
 </html>
