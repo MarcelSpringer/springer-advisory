@@ -11,7 +11,7 @@
 <link rel="alternate" hreflang="x-default" href="https://springer-advisory.de/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Springer Advisory">
-<meta property="og:title" content="Marcel Springer · Springer Advisory — Transformation &amp; Performance. AI-led.">
+<meta property="og:title" content="Marcel Springer · Springer Advisory — Transformation & Performance. AI-led.">
 <meta property="og:description" content="Springer Advisory, München: Transformations- und Performance-Programme mit KI-gestützter Delivery — Carve-out, M&A, Organisation & Governance, Strategie. Marcel Springer, Senior Advisor.">
 <meta property="og:url" content="https://springer-advisory.de/">
 <meta property="og:locale" content="de_DE">
@@ -19,257 +19,8 @@
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='40' width='10' height='20' fill='%23C6D2CF'/%3E%3Crect x='19' y='28' width='10' height='32' fill='%234E9184'/%3E%3Crect x='34' y='16' width='10' height='44' fill='%231F4E46'/%3E%3Crect x='49' y='4' width='10' height='56' fill='%238A6A28'/%3E%3C/svg%3E">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Marcel Springer","url":"https://springer-advisory.de/","jobTitle":"Senior Advisor","address":{"@type":"PostalAddress","addressLocality":"München","addressCountry":"DE"},"sameAs":["https://www.linkedin.com/in/marcel-springer-005950b0"]}</script>
-
-<!--
-  Springer Advisory — full page, redesigned.
-  FONTS: fonts.css carries the same embedded faces the live site already uses
-  (Archivo 500, Newsreader 300 roman + italic). Same origin, no third-party
-  request. Weights are held to those faces so nothing is synthesised.
--->
 <link rel="stylesheet" href="fonts.css">
-<style>
-:root{
-  /* one neutral system, shared with the deck */
-  --paper:#F4F4F1; --paper-2:#E9E9E4; --ink:#1B1C1B; --muted:#5A5D5C;
-  /* pine is the accent, brass the editorial mark */
-  --pine:#1F4E46; --pine-deep:#143A33; --pine-lift:#4E9184;
-  --brass:#8A6A28; --sage:#C6D2CF;
-  --rule:#DCDCD6; --rule-2:#C8C8C1; --numeral:#868A88;
-  --on-dark:rgba(244,244,241,.88); --rule-dark:rgba(244,244,241,.22);
-  --serif:'Newsreader',Georgia,'Times New Roman',serif;
-  --sans:'Archivo','Helvetica Neue',Arial,sans-serif;
-  /* nine named steps, no ad-hoc sizes */
-  --t-label:12px; --t-small:15px; --t-body:17px; --t-lede:21px;
-  --t-h4:24px; --t-h3:28px; --t-numeral:40px;
-  --t-h2:clamp(30px,4.4vw,44px); --t-h1:clamp(40px,6.6vw,76px);
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{background:var(--paper);color:var(--ink);font-family:var(--sans);
-  font-size:var(--t-body);line-height:1.62;-webkit-font-smoothing:antialiased}
-.wrap{max-width:1240px;margin:0 auto;padding:0 32px}
-a{color:var(--pine);text-decoration:none}
-a:hover{color:var(--pine-deep)}
-:focus-visible{outline:2px solid var(--pine);outline-offset:3px}
-.skip{position:absolute;left:-9999px}
-.skip:focus{left:32px;top:12px;position:fixed;z-index:99;background:var(--pine);
-  color:var(--paper);padding:12px 18px}
-
-.eyebrow{font-family:var(--sans);font-size:var(--t-label);font-weight:500;
-  letter-spacing:.22em;text-transform:uppercase;color:var(--brass)}
-h1,h2,h3,h4{font-family:var(--serif);font-weight:300;letter-spacing:-.02em;text-wrap:balance}
-h2{font-size:var(--t-h2);line-height:1.1;margin-top:16px;max-width:17em}
-h2 i,h1 i{font-style:italic;color:var(--pine)}
-.lede{font-size:var(--t-lede);font-family:var(--serif);font-weight:300;
-  line-height:1.5;color:var(--muted);margin-top:22px;max-width:38em;text-wrap:pretty}
-.section{padding:112px 0}
-.section-sm{padding:88px 0}
-
-/* ---------- header ---------- */
-header.top{border-bottom:1px solid var(--rule)}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;
-  flex-wrap:wrap;padding:20px 0}
-.brand{font-size:var(--t-label);font-weight:500;letter-spacing:.2em;
-  text-transform:uppercase;color:var(--ink);min-height:44px;display:flex;align-items:center}
-.nav ul{display:flex;gap:4px;list-style:none;flex-wrap:wrap}
-.nav ul a{display:flex;align-items:center;min-height:44px;padding:0 14px;
-  font-size:var(--t-label);font-weight:500;letter-spacing:.16em;
-  text-transform:uppercase;color:var(--muted)}
-.nav ul a:hover,.nav ul a[aria-current]{color:var(--pine)}
-
-/* ---------- hero ---------- */
-.hero{padding:112px 0 88px}
-.hero h1{font-size:var(--t-h1);line-height:1.02;margin-top:26px;max-width:14em}
-.hero .lede{max-width:34em}
-.cta{display:inline-flex;align-items:center;gap:12px;min-height:52px;
-  margin-top:38px;padding:0 28px;background:var(--pine);color:var(--paper);
-  font-family:var(--sans);font-size:var(--t-small);font-weight:500;
-  letter-spacing:.14em;text-transform:uppercase}
-.cta:hover{background:var(--pine-deep);color:var(--paper)}
-.cta svg{width:16px;height:16px;flex:none}
-
-/* ---------- proof ticker ---------- */
-.ticker{background:var(--paper-2);border-top:1px solid var(--rule);
-  border-bottom:1px solid var(--rule);overflow:hidden;padding:16px 0}
-.ticker-track{display:flex;gap:0;white-space:nowrap;animation:slide 46s linear infinite}
-@media (prefers-reduced-motion:reduce){
-  .ticker-track{animation:none;overflow-x:auto;white-space:normal;flex-wrap:wrap}}
-@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-.ticker span{font-size:var(--t-label);font-weight:500;letter-spacing:.16em;
-  text-transform:uppercase;color:var(--muted);padding:0 26px}
-.ticker span.dot{color:var(--muted);padding:0}
-
-/* ---------- shared: hairline grid ---------- */
-.hgrid{display:grid;gap:1px;background:var(--rule);margin-top:56px;
-  border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
-.hgrid>*{background:var(--paper);padding:30px 30px 34px}
-.g3{grid-template-columns:repeat(3,1fr)}
-.num{font-family:var(--sans);font-size:var(--t-label);font-weight:500;
-  letter-spacing:.16em;color:var(--brass)}
-h3{font-size:var(--t-h3);font-weight:300;line-height:1.18;margin-top:14px;letter-spacing:-.01em}
-.hgrid p{font-size:var(--t-small);color:var(--muted);margin-top:14px;line-height:1.6}
-
-/* ---------- leistungen ---------- */
-.lrow{display:grid;grid-template-columns:88px 1fr 1.25fr;gap:0 48px;
-  padding:34px 0;border-top:1px solid var(--rule);align-items:start}
-.lrow:last-child{border-bottom:1px solid var(--rule)}
-.lrow .n{font-family:var(--serif);font-size:var(--t-numeral);font-weight:300;
-  line-height:1;color:var(--numeral)}
-.lrow h3{margin-top:0}
-.lrow p{font-size:var(--t-small);color:var(--muted);line-height:1.62}
-.vendor{margin-top:34px;font-size:var(--t-small);color:var(--muted);max-width:46em}
-
-/* ---------- reifegrad ---------- */
-.mark{display:block;width:100%;height:auto;margin-bottom:18px}
-.mark .node{fill:var(--numeral)}
-.mark .built,.mark .tool{fill:var(--pine)}
-.mark .link{stroke:var(--rule-2);stroke-width:.7;fill:none}
-.mark .link.dash{stroke-dasharray:2 2.4}
-.lvl{font-family:var(--sans);font-size:var(--t-label);font-weight:500;
-  letter-spacing:.18em;text-transform:uppercase;color:var(--brass)}
-.rows{margin-top:20px}
-.row{border-top:1px solid var(--rule);padding:11px 0}
-.row:first-child{border-top:0;padding-top:0}
-.rk{font-family:var(--sans);font-size:var(--t-label);font-weight:500;letter-spacing:.14em;
-  text-transform:uppercase;color:var(--brass)}
-.rv{font-size:var(--t-small);line-height:1.55;margin-top:5px;color:var(--ink)}
-.rv.dim{color:var(--muted)}
-.rv b{font-weight:500}
-
-.spine{background:var(--pine);color:var(--paper);padding:34px 36px}
-.spine .k{font-family:var(--sans);font-size:var(--t-label);font-weight:500;
-  letter-spacing:.2em;text-transform:uppercase;color:var(--sage)}
-.spine .t{font-family:var(--serif);font-weight:300;font-size:var(--t-h3);
-  line-height:1.16;margin-top:10px;color:var(--paper);max-width:22em}
-.spine3{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;
-  background:var(--rule-dark);margin-top:28px;border-top:1px solid var(--rule-dark)}
-.sp{background:var(--pine);padding:20px 18px}
-.sp .k2{font-family:var(--sans);font-size:var(--t-label);font-weight:500;letter-spacing:.14em;
-  text-transform:uppercase;color:var(--sage)}
-.sp .v2{font-size:var(--t-small);line-height:1.55;margin-top:7px;color:var(--on-dark)}
-.rail{display:flex;align-items:center;gap:18px;margin-top:30px;flex-wrap:wrap}
-.rail .cap{font-family:var(--sans);font-size:var(--t-label);font-weight:500;
-  letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-.rail .cap.on{color:var(--pine)}
-.rail .ln{flex:1;min-width:80px;height:3px;
-  background:linear-gradient(90deg,var(--rule-2) 0%,var(--pine-lift) 55%,var(--pine) 100%)}
-.fwnote{margin-top:30px;padding-top:20px;border-top:1px solid var(--rule);
-  font-size:var(--t-small);line-height:1.6;color:var(--muted);max-width:60em}
-.fwnote b{color:var(--ink);font-weight:500}
-.ask{font-family:var(--serif);font-size:var(--t-h4);font-weight:300;color:var(--pine);
-  margin-top:24px;display:block}
-
-/* ---------- vorgehen ---------- */
-.ic{display:block;width:34px;height:34px;margin-bottom:16px}
-.ic .g{fill:none;stroke:var(--rule-2);stroke-width:1.3;stroke-linecap:round}
-.ic .gf{fill:var(--numeral)}
-.ic .p{fill:var(--pine)}
-.ic .pl{fill:none;stroke:var(--pine);stroke-width:1.7;stroke-linecap:round}
-.close{margin-top:60px;padding-top:30px;border-top:1px solid var(--rule-2);
-  display:flex;gap:48px;align-items:baseline;flex-wrap:wrap;justify-content:space-between}
-.close p{font-size:var(--t-small);color:var(--muted);max-width:38em}
-.close .ctat{font-family:var(--serif);font-size:var(--t-h4);font-weight:300;color:var(--pine)}
-
-/* ---------- referenzen (deep pine ground) ---------- */
-.dark{background:var(--pine-deep);color:var(--paper)}
-.dark .eyebrow{color:var(--sage)}
-.dark h2{color:var(--paper)}
-.dark .lede{color:var(--sage)}
-.dark h2 i,.dark h1 i{color:var(--sage)}
-.refgroup{border-top:1px solid var(--rule-dark);padding:38px 0 8px;
-  display:grid;grid-template-columns:88px 1fr;gap:0 48px}
-.refgroup .n{font-family:var(--serif);font-size:var(--t-numeral);font-weight:300;
-  line-height:1;color:var(--sage)}
-.refgroup .cat{font-family:var(--serif);font-size:var(--t-h4);font-weight:300;color:var(--paper)}
-.ritem{padding:20px 0;border-top:1px solid var(--rule-dark);margin-top:20px}
-.ritem:first-of-type{border-top:0;margin-top:14px}
-.ritem h4{font-family:var(--sans);font-size:var(--t-body);font-weight:500;
-  letter-spacing:0;color:var(--paper);line-height:1.4}
-.ritem p{font-size:var(--t-small);color:var(--sage);margin-top:8px;line-height:1.6;max-width:52em}
-
-/* ---------- profil ---------- */
-.cv{border-top:1px solid var(--rule);margin-top:56px}
-.cvrow{display:grid;grid-template-columns:minmax(0,0.85fr) minmax(0,1.6fr) 116px;
-  gap:10px 32px;padding:15px 0;border-bottom:1px solid var(--rule);align-items:baseline}
-.cvrow .r{font-size:var(--t-small);font-weight:500;color:var(--ink);text-wrap:pretty}
-.cvrow .m{font-size:var(--t-small);color:var(--muted);text-wrap:pretty}
-.cvrow .y{font-size:var(--t-small);color:var(--muted);text-align:right;
-  white-space:nowrap;font-variant-numeric:tabular-nums}
-
-/* ---------- kontakt ---------- */
-.contact{display:flex;gap:56px;flex-wrap:wrap;align-items:flex-start;
-  justify-content:space-between;margin-top:36px}
-.contact h2{margin-top:0}
-.clinks{display:flex;flex-direction:column;gap:4px}
-.clinks a,.clinks span{display:flex;align-items:center;min-height:44px;
-  font-size:var(--t-small);color:var(--muted)}
-.clinks a{color:var(--pine);font-weight:500}
-
-footer{border-top:1px solid var(--rule);padding:28px 0 40px;margin-top:24px}
-.frow{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
-.frow span,.frow a{font-size:var(--t-label);letter-spacing:.14em;
-  text-transform:uppercase;color:var(--muted)}
-.frow nav{display:flex;gap:4px}
-.frow nav a{display:flex;align-items:center;min-height:44px;padding:0 12px}
-
-
-/* ---------- profil ---------- */
-.pgrid{display:grid;grid-template-columns:auto 1fr;gap:64px;align-items:start;margin-top:44px}
-.portrait{width:180px;height:180px;object-fit:cover;filter:grayscale(100%) contrast(1.05)}
-.pgrid h2{margin-top:0}
-.pgrid .prose{margin-top:28px;max-width:58em}
-.pgrid .prose p{font-size:var(--t-body);color:var(--muted);line-height:1.68;text-wrap:pretty}
-.pgrid .prose p+p{margin-top:20px}
-
-/* ---------- footer disclosures ---------- */
-footer details{margin-top:22px;max-width:76ch;border-top:1px solid var(--rule)}
-footer summary{cursor:pointer;min-height:44px;display:flex;align-items:center;
-  font-family:var(--sans);font-size:var(--t-label);font-weight:500;
-  letter-spacing:.14em;text-transform:uppercase;color:var(--muted);list-style:none}
-footer summary::-webkit-details-marker{display:none}
-footer summary::after{content:'+';margin-left:10px;font-size:14px;color:var(--brass)}
-footer details[open] summary::after{content:'\2212'}
-footer summary:hover{color:var(--pine)}
-footer .legal{padding-bottom:22px;font-size:var(--t-small);color:var(--muted);line-height:1.7}
-footer .legal p{margin-top:10px;max-width:76ch}
-footer .legal p:first-child{margin-top:0}
-
-.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;
-  overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-
-/* ---------- scroll behaviour (restored from the original site) ---------- */
-.progress{position:fixed;top:0;left:0;right:0;height:2px;background:var(--brass);
-  transform:scaleX(0);transform-origin:left;z-index:30}
-header.top{position:sticky;top:0;z-index:10;background:rgba(244,244,241,.94);
-  backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
-section[id],div[id]{scroll-margin-top:84px}
-@media (prefers-reduced-motion: no-preference){
-  body.js [data-reveal]{opacity:0;transform:translateY(16px);
-    transition:opacity .7s cubic-bezier(.2,.7,.3,1),transform .7s cubic-bezier(.2,.7,.3,1)}
-  body.js [data-reveal].in{opacity:1;transform:none}
-}
-
-@media(max-width:980px){
-  .g3{grid-template-columns:repeat(2,1fr)}
-  .spine3{grid-template-columns:1fr}
-  .lrow{grid-template-columns:56px 1fr;gap:0 24px}
-  .lrow p{grid-column:2}
-}
-@media(max-width:680px){
-  .pgrid{grid-template-columns:1fr;gap:28px}
-  .cvrow{grid-template-columns:1fr auto;gap:4px 16px}
-  .cvrow .m{grid-column:1/-1}
-  .wrap{padding:0 20px}
-  .g3{grid-template-columns:1fr}
-  .section{padding:72px 0}
-  .hero{padding:72px 0 56px}
-  .refgroup{grid-template-columns:1fr;gap:12px}
-  .cvrow{grid-template-columns:1fr;gap:2px}
-  .cvrow .m{text-align:left}
-  .spine{padding:28px 22px}
-}
-</style>
+<link rel="stylesheet" href="site.css">
 </head>
 <body id="top">
 <div class="progress" data-progress aria-hidden="true"></div>
@@ -284,7 +35,7 @@ section[id],div[id]{scroll-margin-top:84px}
       <li><a href="#vorgehen">Vorgehen</a></li>
       <li><a href="#referenzen">Referenzen</a></li>
       <li><a href="#profil">Profil</a></li>
-      <li><a href="en.html">EN</a></li>
+      <li><a href="en.html">DE / EN</a></li>
       <li><a href="#kontakt">Kontakt</a></li>
     </ul></nav>
   </div>
@@ -292,318 +43,501 @@ section[id],div[id]{scroll-margin-top:84px}
 <main>
 
 <!-- ================= HERO ================= -->
-<div class="wrap hero" data-reveal>
-  <p class="eyebrow">Marcel Springer · Senior Advisor · München</p>
-  <h1>Strategie ist ein Versprechen. <i>Umsetzung ist der Beweis.</i></h1>
-  <p class="lede">Transformations- und Performance-Programme mit KI-gestützter Delivery für Vorstände, Geschäftsführungen und Investoren. Über 20 Jahre Strategie- und Umsetzungserfahrung: Oliver Wyman, ADAC, Allianz.</p>
-  <a class="cta" href="mailto:marcel.springer@springer-advisory.de">Gespräch vereinbaren
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
-  </a>
-</div>
+<section class="hero-dark">
+  <div class="hero-top">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="hero-shot" aria-hidden="true">
+      <img src="marcel-springer.png" alt="" width="180" height="180">
+      <span class="tint"></span><span class="fade"></span><span class="fade-b"></span>
+    </div>
+    <div class="wrap hero-inner">
+      <p class="eyebrow">Marcel Springer · Senior Advisor · München</p>
+      <div class="hero-rule"></div>
+      <h1><span class="m"><span>Strategie ist</span></span><span class="m"><span>ein Versprechen.</span></span><span class="m"><span>Umsetzung ist der Beweis.</span></span></h1>
+      <p class="lede">Transformations- und Performance-Programme mit KI-gestützter Delivery für Vorstände, Geschäftsführungen und Investoren.</p>
+      <a class="cta cta-light" href="mailto:marcel.springer@springer-advisory.de">Gespräch vereinbaren <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="kpis">
+      <div class="kpi"><b>&gt;€100 Mio.</b><span>verhandelt</span></div>
+      <div class="kpi"><b>20+ Jahre</b><span>Strategie &amp; Umsetzung</span></div>
+      <div class="kpi"><b>3 Säulen</b><span>ADAC-Separation geleitet</span></div>
+    </div>
+    <div class="hero-cue">
+      <span class="track" aria-hidden="true"><i></i></span>
+      <span class="t">Leistungen — fünf Felder, ein Register</span>
+    </div>
+  </div>
+</section>
 
-<div class="ticker" aria-hidden="true"><div class="ticker-track">
-  <span>20+ Jahre Strategie &amp; Umsetzung</span><span class="dot">·</span>
-  <span>&gt;€100 Mio. verhandelt</span><span class="dot">·</span>
-  <span>ADAC-Aufspaltung in drei Säulen geleitet</span><span class="dot">·</span>
-  <span>Neues Geschäft: €100 Mio. Umsatz im ersten Jahr</span><span class="dot">·</span>
-  <span>100+ Mitarbeitende AI-upskilled</span><span class="dot">·</span>
-  <span>20+ Jahre Strategie &amp; Umsetzung</span><span class="dot">·</span>
-  <span>&gt;€100 Mio. verhandelt</span><span class="dot">·</span>
-  <span>ADAC-Aufspaltung in drei Säulen geleitet</span><span class="dot">·</span>
-  <span>Neues Geschäft: €100 Mio. Umsatz im ersten Jahr</span><span class="dot">·</span>
-  <span>100+ Mitarbeitende AI-upskilled</span><span class="dot">·</span>
-</div></div>
-
-<!-- ================= LEISTUNGEN ================= -->
+<!-- ================= SERVICES ================= -->
 <section class="section" id="leistungen">
   <div class="wrap">
     <p class="eyebrow">Leistungen</p>
-    <h2 class="sr-only">Leistungen</h2>
+    <h2>Fünf Felder, ein Register. <i>Sie wählen, was Sie betrifft.</i></h2>
+    <div class="reg" data-reveal>
+      <div class="reg-tabs" role="tablist" aria-label="Leistungen">
+        <button class="reg-tab" type="button" role="tab" id="tab-1" aria-controls="panel-1" aria-selected="true"><span class="n">01</span><span class="t">Transformation &amp; Carve-out</span></button>
+        <button class="reg-tab" type="button" role="tab" id="tab-2" aria-controls="panel-2" aria-selected="false"><span class="n">02</span><span class="t">KI-Transformation &amp; Enablement</span></button>
+        <button class="reg-tab" type="button" role="tab" id="tab-3" aria-controls="panel-3" aria-selected="false"><span class="n">03</span><span class="t">M&amp;A &amp; Integration</span></button>
+        <button class="reg-tab" type="button" role="tab" id="tab-4" aria-controls="panel-4" aria-selected="false"><span class="n">04</span><span class="t">Organisation &amp; Governance</span></button>
+        <button class="reg-tab" type="button" role="tab" id="tab-5" aria-controls="panel-5" aria-selected="false"><span class="n">05</span><span class="t">Strategie &amp; neue Geschäftsmodelle</span></button>
+      </div>
+      <div>
+      <div class="reg-panel" id="panel-1" role="tabpanel" aria-labelledby="tab-1">
+        <div>
+          <p class="kicker">Programme, die geliefert werden</p>
+          <p class="panel-lede">Transformations-, Turnaround- und Separationsprogramme: vom Zielbild bis zur Day-1-Readiness.</p>
+          <div class="gets">
+            <div class="get"><b>Zielbild</b><span>Entscheidungsreifes Zielbild mit belastbarem Business Case</span></div>
+            <div class="get"><b>Governance</b><span>Programmstruktur, Steuerungskadenz, Board-Reporting</span></div>
+            <div class="get"><b>Umsetzung</b><span>Workstream-Steuerung bis Day 1 und in die Linie</span></div>
+          </div>
+          <p class="proof">Referenzprojekt: operative und finanzielle Aufspaltung des ADAC in das Drei-Säulen-Modell (e. V. – SE – Stiftung).</p>
+        </div>
+        <div>
+          <div class="markbars"><div class="mk mk-split"><i class="one"></i><i class="ln"></i><span class="three"><i></i><i></i><i></i></span></div></div>
+          <p class="markcap">Ein Haus wird zu drei tragfähigen Einheiten</p>
+        </div>
+      </div>
 
-    <div style="margin-top:52px" data-reveal>
-      <div class="lrow"><span class="n">01</span>
-        <h3>Transformation &amp; Carve-out</h3>
-        <p>Aufbau und Führung von Transformations-, Turnaround- und Separationsprogrammen: Zielbild, Governance, Workstream-Steuerung, Day-1-Readiness. Referenzprojekt: operative und finanzielle Aufspaltung des ADAC in das heutige Drei-Säulen-Modell (e. V. – SE – Stiftung).</p>
+      <div class="reg-panel" hidden id="panel-2" role="tabpanel" aria-labelledby="tab-2">
+        <div>
+          <p class="kicker">Werkzeuge statt Pilotprojekte</p>
+          <p class="panel-lede">Kernprozesse mit GenAI- und Agentic-AI-Hebeln neu gebaut, dazu Training für den Einsatz im Tagesgeschäft.</p>
+          <div class="gets">
+            <div class="get"><b>Prozesse</b><span>Redesign an Ihren echten Fällen, im Einsatz ab Woche eins</span></div>
+            <div class="get"><b>Artefakte</b><span>Skills, Rechner, Tracker, entscheidungsreifes Reporting</span></div>
+            <div class="get"><b>Befähigung</b><span>Trainings, Skill-Bibliotheken, Arbeitsstandards</span></div>
+          </div>
+          <p class="proof">Ausgerollt für über 100 Mitarbeitende im Allianz-Konzernumfeld. Messbar ab Woche eins, mit Ausgangsmessung vor dem ersten Werkzeug.</p>
+        </div>
+        <div>
+          <div class="markbars"><div class="mk mk-grid"><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i></div></div>
+          <p class="markcap">Eine Minderheit in jedem Bereich baut selbst</p>
+        </div>
       </div>
-      <div class="lrow"><span class="n">02</span>
-        <h3>KI-Transformation &amp; Enablement</h3>
-        <p>Neugestaltung von Kernprozessen mit GenAI- und Agentic-AI-Hebeln, dazu praxisnahe Trainingsprogramme für den produktiven KI-Einsatz im Tagesgeschäft. Messbare Effizienz- und Qualitätsgewinne in der Linie statt Pilotprojekten ohne Skalierung.</p>
+
+      <div class="reg-panel" hidden id="panel-3" role="tabpanel" aria-labelledby="tab-3">
+        <div>
+          <p class="kicker">Vom Deal in die Linie</p>
+          <p class="panel-lede">Verhandlungsführung, Due Diligence und Post-Merger-Integration in einer Hand.</p>
+          <div class="gets">
+            <div class="get"><b>Vorbereitung</b><span>Zielbild, Bewertungslogik, Verhandlungsstrategie</span></div>
+            <div class="get"><b>Abschluss</b><span>Verhandlungsführung am Tisch, nicht im Hintergrund</span></div>
+            <div class="get"><b>Integration</b><span>Erste PMI-Phase mit Verantwortung für das Ergebnis</span></div>
+          </div>
+          <p class="proof">Anteilsübertragung 51 % ADAC Autoversicherung AG (&gt; €100 Mio.) inkl. erster Integrationsphase; +100 % Verkaufswachstum im Wechselgeschäft im ersten Jahr.</p>
+        </div>
+        <div>
+          <div class="markbars"><div class="mk mk-merge"><i></i><i></i></div></div>
+          <p class="markcap">Zwei Einheiten, eine Steuerung</p>
+        </div>
       </div>
-      <div class="lrow"><span class="n">03</span>
-        <h3>M&amp;A &amp; Integration</h3>
-        <p>Verhandlungsführung, Due Diligence und Post-Merger-Integration: von der Deal-Vorbereitung über den Abschluss bis zur Integration in der Linie.</p>
+
+      <div class="reg-panel" hidden id="panel-4" role="tabpanel" aria-labelledby="tab-4">
+        <div>
+          <p class="kicker">Steuerung, die trägt</p>
+          <p class="panel-lede">Organisationsdesign, Steuerungsmodelle und KPI-Systeme passend zur Strategie.</p>
+          <div class="gets">
+            <div class="get"><b>Struktur</b><span>Organisationsdesign und cross-funktionale Teams</span></div>
+            <div class="get"><b>Steuerung</b><span>Zielsysteme, KPI-Logik, Entscheidungswege</span></div>
+            <div class="get"><b>Gremien</b><span>Aufsichtsrats- und Prüfungsausschuss-Erfahrung</span></div>
+          </div>
+          <p class="proof">Aufsichtsrat Arisa Assurances SA &amp; Arisa Ré, Luxemburg, mit Vorsitz des Prüfungsausschusses. Governance-Mandate seit 2024, u. a. im DAX-Konzernumfeld.</p>
+        </div>
+        <div>
+          <div class="markbars"><div class="mk mk-org"><i class="top"></i><i class="stem"></i><i class="cross"></i><span class="drops"><i></i><i></i><i></i></span><span class="boxes"><i></i><i></i><i></i></span></div></div>
+          <p class="markcap">Entscheidungswege, die halten</p>
+        </div>
       </div>
-      <div class="lrow"><span class="n">04</span>
-        <h3>Organisation &amp; Governance</h3>
-        <p>Organisationsdesign, Steuerungsmodelle und KPI-Systeme passend zur Strategie, ergänzt um Gremien- und Aufsichtsratserfahrung.</p>
+
+      <div class="reg-panel" hidden id="panel-5" role="tabpanel" aria-labelledby="tab-5">
+        <div>
+          <p class="kicker">Von der Idee zur Rechtseinheit</p>
+          <p class="panel-lede">Konzern- und Geschäftsfeldstrategien, und der Aufbau neuer Geschäfte bis zur eigenen Einheit.</p>
+          <div class="gets">
+            <div class="get"><b>Strategie</b><span>Konzern- und Geschäftsfeldstrategie, gruppenweit implementiert</span></div>
+            <div class="get"><b>Aufbau</b><span>Neues Geschäft von null bis zum Marktstart</span></div>
+            <div class="get"><b>Ausgründung</b><span>Überführung in eine eigene Rechtseinheit</span></div>
+          </div>
+          <p class="proof">CO₂-Zertifikatehandel für E-Auto-Besitzer: 170.000 Kunden und €100 Mio. Umsatz in zwölf Monaten, danach Ausgründung.</p>
+        </div>
+        <div>
+          <div class="markbars"><div class="mk mk-steps"><i></i><i></i><i></i><i></i></div></div>
+          <p class="markcap">Idee · Pilot · Skalierung · eigene Einheit</p>
+        </div>
       </div>
-      <div class="lrow"><span class="n">05</span>
-        <h3>Strategie &amp; neue Geschäftsmodelle</h3>
-        <p>Entwicklung von Konzern- und Geschäftsfeldstrategien und Aufbau neuer Geschäfte: von der Idee bis zur eigenen Rechtseinheit.</p>
       </div>
     </div>
     <p class="vendor">Enterprise-AI-Plattformen, u. a. Anthropic Claude (Enterprise). Die Beratung ist vendor-agnostisch.</p>
   </div>
 </section>
 
-<!-- ================= REIFEGRAD ================= -->
-<section class="section" id="reifegrad">
+<!-- ================= MATURITY SELF-TEST ================= -->
+<section class="section" id="reifegrad" style="padding-top:0">
   <div class="wrap">
-    <p class="eyebrow">Reifegrad</p>
+    <p class="eyebrow">Reifegrad · Selbsttest</p>
     <h2>Reife ist nicht, wer das Werkzeug hat. <i>Sondern wer damit bauen kann.</i></h2>
-    <p class="lede">Drei Stufen, unterschieden danach, wo die Baufähigkeit sitzt. Jede Stufe bringt echten Nutzen. Nur die dritte wächst kumulativ, und nur dann, wenn jemand die Pflege verantwortet.</p>
-
-    <div class="hgrid g3" data-reveal>
-      <article>
-        <svg class="mark" viewBox="0 0 260 72" aria-hidden="true">
-          <g class="link dash"><path d="M130 36 55 12M130 36 90 7M130 36 160 7M130 36 195 12M130 36 25 36M130 36 235 36M130 36 55 60M130 36 90 65M130 36 160 65M130 36 195 60"/></g>
-          <rect class="tool" x="120" y="28" width="20" height="16"/>
-          <path d="M124 46v6l6-6z" class="tool"/>
-          <g class="node">
-            <circle cx="55" cy="12" r="3.2"/><circle cx="90" cy="7" r="3.2"/>
-            <circle cx="160" cy="7" r="3.2"/><circle cx="195" cy="12" r="3.2"/>
-            <circle cx="25" cy="36" r="3.2"/><circle cx="235" cy="36" r="3.2"/>
-            <circle cx="55" cy="60" r="3.2"/><circle cx="90" cy="65" r="3.2"/>
-            <circle cx="160" cy="65" r="3.2"/><circle cx="195" cy="60" r="3.2"/>
-          </g>
-        </svg>
-        <p class="lvl">Stufe 1 · Unterstützte Arbeit</p>
-        <h3>Alle bekommen ein Werkzeug</h3>
-        <div class="rows">
-          <div class="row"><p class="rk">Wer baut</p><p class="rv"><b>Niemand</b></p></div>
-          <div class="row"><p class="rk">Was es bringt</p><p class="rv">Echte persönliche Entlastung bei Entwurf, Recherche, Analyse und Vorbereitung.</p></div>
-          <div class="row"><p class="rk">Wo es endet</p><p class="rv dim">Der Wert lebt in einer Sitzung und einem Kopf. Es sammelt sich nichts an.</p></div>
+    <p class="lede">Drei Fragen. Danach steht, wo der Großteil Ihrer Arbeit heute liegt — und was der nächste Schritt ist.</p>
+    <div class="test" data-reveal data-test data-verdicts='[{"title":"Stufe 1 · Unterstützte Arbeit","next":"Der Wert lebt heute in einzelnen Köpfen. Erster Schritt: ein Bereich, ein Aufgabentyp, Ausgangsmessung vor dem ersten Werkzeug. Sechs bis acht Wochen bis zum belegten Unterschied."},{"title":"Stufe 2 · Zentrales Bauen","next":"Der Engpass ist Durchsatz, nicht Fähigkeit. Erster Schritt: gemeinsame Bausteine öffnen und eine Minderheit in den Fachbereichen befähigen, damit kleine Anliegen nicht liegen bleiben."},{"title":"Stufe 3 · Verteiltes Bauen","next":"Die Fähigkeit sitzt richtig. Erster Schritt: Verantwortliche je Artefakt benennen, Leitplanken und Prüfung etablieren — ohne Pflege verfällt der Bestand."}]' data-strings='{"status":"{n} von 3 beantwortet","placeholderTitle":"Drei Fragen, dann steht Ihr Schwerpunkt.","placeholderNext":"Die Auswertung erscheint, sobald alle drei Fragen beantwortet sind. Keine Erfassung, keine Übermittlung — die Rechnung läuft im Browser.","tie":"Ihre Antworten liegen gleichauf — konservativ eingeordnet. "}'>
+      <div class="test-q">
+        <div class="q">
+          <div class="q-head"><span class="n">01</span><p>Wer baut heute die Werkzeuge?</p></div>
+          <div class="q-opts">
+            <button class="opt" type="button" data-q="0" data-v="0" aria-pressed="false">Niemand — es wird nur genutzt</button>
+            <button class="opt" type="button" data-q="0" data-v="1" aria-pressed="false">Ein zentrales Spezialistenteam</button>
+            <button class="opt" type="button" data-q="0" data-v="2" aria-pressed="false">Einzelne in den Fachbereichen</button>
+          </div>
         </div>
-      </article>
 
-      <article>
-        <svg class="mark" viewBox="0 0 260 72" aria-hidden="true">
-          <g class="built"><circle cx="112" cy="8" r="3.2"/><circle cx="130" cy="8" r="3.2"/><circle cx="148" cy="8" r="3.2"/></g>
-          <rect class="tool" x="118" y="20" width="24" height="18"/>
-          <path d="M125 26l-3 3 3 3M135 26l3 3-3 3" stroke="#F4F4F1" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-          <g class="link"><path d="M130 38 40 60M130 38 62 60M130 38 84 60M130 38 107 60M130 38 130 60M130 38 153 60M130 38 176 60M130 38 198 60M130 38 220 60"/></g>
-          <g class="node">
-            <circle cx="40" cy="63" r="3.2"/><circle cx="62" cy="63" r="3.2"/><circle cx="84" cy="63" r="3.2"/>
-            <circle cx="107" cy="63" r="3.2"/><circle cx="130" cy="63" r="3.2"/><circle cx="153" cy="63" r="3.2"/>
-            <circle cx="176" cy="63" r="3.2"/><circle cx="198" cy="63" r="3.2"/><circle cx="220" cy="63" r="3.2"/>
-          </g>
-        </svg>
-        <p class="lvl">Stufe 2 · Zentrales Bauen</p>
-        <h3>Ein Spezialistenteam baut</h3>
-        <div class="rows">
-          <div class="row"><p class="rk">Wer baut</p><p class="rv"><b>Ein Spezialistenteam</b></p></div>
-          <div class="row"><p class="rk">Was es bringt</p><p class="rv">Belastbare, governte Automatisierung und die ersten wiederverwendbaren Bausteine.</p></div>
-          <div class="row"><p class="rk">Wo es endet</p><p class="rv dim">Der Engpass ist der Durchsatz, nicht die Fähigkeit. Kleine Anliegen kommen nie an die Reihe.</p></div>
+        <div class="q">
+          <div class="q-head"><span class="n">02</span><p>Was bleibt nach einer Woche Arbeit übrig?</p></div>
+          <div class="q-opts">
+            <button class="opt" type="button" data-q="1" data-v="0" aria-pressed="false">Ein besseres Dokument</button>
+            <button class="opt" type="button" data-q="1" data-v="1" aria-pressed="false">Eine zentral betreute Anwendung</button>
+            <button class="opt" type="button" data-q="1" data-v="2" aria-pressed="false">Wiederverwendbare Bausteine</button>
+          </div>
         </div>
-      </article>
 
-      <article>
-        <svg class="mark" viewBox="0 0 260 72" aria-hidden="true">
-          <g class="link"><path d="M30 20 72 12M72 12 115 24M115 24 158 10M158 10 200 22M200 22 238 14
-            M30 20 45 56M72 12 88 62M115 24 130 50M158 10 172 64M200 22 212 54M238 14 245 44
-            M45 56 88 62M88 62 130 50M130 50 172 64M172 64 212 54M212 54 245 44
-            M115 24 88 62M158 10 130 50"/></g>
-          <g class="node">
-            <circle cx="72" cy="12" r="3.2"/><circle cx="158" cy="10" r="3.2"/><circle cx="200" cy="22" r="3.2"/>
-            <circle cx="238" cy="14" r="3.2"/><circle cx="45" cy="56" r="3.2"/><circle cx="88" cy="62" r="3.2"/>
-            <circle cx="172" cy="64" r="3.2"/><circle cx="245" cy="44" r="3.2"/>
-          </g>
-          <g class="built">
-            <circle cx="30" cy="20" r="4"/><circle cx="115" cy="24" r="4"/>
-            <circle cx="130" cy="50" r="4"/><circle cx="212" cy="54" r="4"/>
-          </g>
-        </svg>
-        <p class="lvl">Stufe 3 · Verteiltes Bauen</p>
-        <h3>Die Fachbereiche bauen selbst</h3>
-        <div class="rows">
-          <div class="row"><p class="rk">Wer baut</p><p class="rv"><b>Eine Minderheit in jedem Bereich</b></p></div>
-          <div class="row"><p class="rk">Was es bringt</p><p class="rv">Prozesswissen und Baufähigkeit in derselben Person. Das Betriebsmodell ändert sich.</p></div>
-          <div class="row"><p class="rk">Wo es endet</p><p class="rv dim">Wildwuchs, Doppelarbeit, herrenlose Artefakte. Ohne Pflege verfällt der Bestand.</p></div>
+        <div class="q">
+          <div class="q-head"><span class="n">03</span><p>Wer entscheidet über Kosten und Freigaben?</p></div>
+          <div class="q-opts">
+            <button class="opt" type="button" data-q="2" data-v="0" aria-pressed="false">Lizenzen pro Kopf, sonst nichts</button>
+            <button class="opt" type="button" data-q="2" data-v="1" aria-pressed="false">Zentrales Budget, Einzelfreigaben</button>
+            <button class="opt" type="button" data-q="2" data-v="2" aria-pressed="false">Kosten je Anwendung, Schwellenwerte</button>
+          </div>
         </div>
-      </article>
-    </div>
-
-    <div class="spine" data-reveal>
-      <p class="k">Läuft unter allen drei Stufen</p>
-      <p class="t">Die zentrale Einheit verschwindet nie. Ihre Aufgabe ändert sich.</p>
-      <div class="spine3">
-        <div class="sp"><p class="k2">Auf Stufe 1 liefert sie</p>
-          <p class="v2">Zugang, Lizenzen, Richtlinien und die Datengrenze</p></div>
-        <div class="sp"><p class="k2">Auf Stufe 2 liefert sie</p>
-          <p class="v2">Die Anwendungen selbst, und das gesamte Budget</p></div>
-        <div class="sp"><p class="k2">Auf Stufe 3 liefert sie</p>
-          <p class="v2">Gemeinsame Bausteine, Leitplanken und Prüfung. Kosten je Anwendung zugeordnet, Schwellenwerte statt Einzelfreigaben, Verantwortliche je Artefakt.</p></div>
+        <div class="test-foot">
+          <span class="status" data-status>0 von 3 beantwortet</span>
+          <button class="btn-ghost" type="button" data-reset>Zurücksetzen</button>
+        </div>
+      </div>
+      <div class="result">
+        <p class="k">Ihr Schwerpunkt</p>
+        <p class="t" data-result-title>Drei Fragen, dann steht Ihr Schwerpunkt.</p>
+        <div class="lvls">
+          <div>
+            <div class="lvl-top"><span class="lbl">Stufe 1 · Unterstützte Arbeit</span><span class="pct">–</span></div>
+            <div class="lvl-bar"><i></i></div>
+          </div>
+          <div>
+            <div class="lvl-top"><span class="lbl">Stufe 2 · Zentrales Bauen</span><span class="pct">–</span></div>
+            <div class="lvl-bar"><i></i></div>
+          </div>
+          <div>
+            <div class="lvl-top"><span class="lbl">Stufe 3 · Verteiltes Bauen</span><span class="pct">–</span></div>
+            <div class="lvl-bar"><i></i></div>
+          </div>
+        </div>
+        <p class="next" data-result-next>Die Auswertung erscheint, sobald alle drei Fragen beantwortet sind. Keine Erfassung, keine Übermittlung — die Rechnung läuft im Browser.</p>
+        <a class="cta" href="mailto:marcel.springer@springer-advisory.de">Einordnung besprechen <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
       </div>
     </div>
-
-    <div class="rail" data-reveal>
-      <span class="cap">Der Wert beginnt mit jeder Sitzung neu</span>
-      <span class="ln"></span>
-      <span class="cap on">Der Wert wächst als eigener Bestand</span>
-    </div>
-
-    <p class="fwnote"><b>Die Stufen schließen sich nicht aus.</b> Die meisten Häuser betreiben alle drei gleichzeitig. Die nützliche Frage ist, wo der Großteil der Arbeit liegt. Zu Anteilen gibt es keine belastbare branchenübergreifende Zahl, deshalb steht hier keine.</p>
-    <span class="ask">Wo steht Ihr Haus?</span>
+    <p class="fwnote"><b>Die Stufen schließen sich nicht aus.</b> Die meisten Häuser betreiben alle drei gleichzeitig. Die nützliche Frage ist, wo der Großteil der Arbeit liegt.</p>
   </div>
 </section>
 
-<!-- ================= VORGEHEN ================= -->
+<!-- ================= APPROACH ================= -->
 <section class="section" id="vorgehen" style="padding-top:0">
   <div class="wrap">
     <p class="eyebrow">Vorgehen</p>
-    <h2>Wie ich arbeite. <i>Und was bleibt, wenn ich gehe.</i></h2>
-    <p class="lede">Referenzen zeigen, was möglich ist. Dieser Abschnitt zeigt, wie es in Ihrem Haus abläuft: wer baut, was gemessen wird und was am letzten Tag zurückbleibt.</p>
+    <h2>Am Ende steht kein Bericht. <i>Sondern ein transparentes Transformation-Dashboard, das Ihr Team selbst weiterführt.</i></h2>
+    <p class="lede">So sieht der Wochenstand eines Transformation Office aus: filtern, Zeile aufklappen, entscheiden. Nach dem Auftrag pflegt Ihr Team es selbst weiter.</p>
 
-    <div class="hgrid g3" data-reveal>
-      <article>
-        <svg class="ic" viewBox="0 0 36 36" aria-hidden="true">
-          <rect class="g" x="5.5" y="7.5" width="15" height="15"/><rect class="p" x="14" y="16" width="16" height="14"/>
-        </svg>
-        <p class="num">01</p>
-        <h3>Ergebnisse, keine Empfehlungen</h3>
-        <p>Am Ende steht kein Empfehlungsbericht, sondern funktionierende Werkzeuge: Skills, Rechner, Tracker, entscheidungsreifes Reporting. Gebaut an Ihren echten Fällen und im Einsatz ab der ersten Woche.</p>
-      </article>
-      <article>
-        <svg class="ic" viewBox="0 0 36 36" aria-hidden="true">
-          <circle class="p" cx="10" cy="10" r="4"/><circle class="g" cx="26" cy="10" r="3.6"/>
-          <path class="g" d="M11 14l4.5 7M25 14l-4.5 7"/><rect class="p" x="14" y="22" width="8" height="8"/>
-        </svg>
-        <p class="num">02</p>
-        <h3>Mit Ihnen, nicht für Sie</h3>
-        <p>Wir bauen gemeinsam. Ihre Fachleute definieren, was gut ist, und führen bei mindestens einem Werkzeug selbst die Feder. Wer eine Methode einmal gebaut hat, baut die nächste allein.</p>
-      </article>
-      <article>
-        <svg class="ic" viewBox="0 0 36 36" aria-hidden="true">
-          <rect class="gf" x="10" y="19" width="6" height="10"/><rect class="p" x="21" y="9" width="6" height="20"/>
-          <path class="g" d="M5 29.5h26"/>
-        </svg>
-        <p class="num">03</p>
-        <h3>Messbar ab Woche eins</h3>
-        <p>Vor dem ersten Werkzeug steht die Ausgangsmessung: Was leistet die KI allein, was leistet Ihr Team heute. Erst danach lässt sich der Unterschied belegen, auch wenn er unbequem ausfällt.</p>
-      </article>
-      <article>
-        <svg class="ic" viewBox="0 0 36 36" aria-hidden="true">
-          <path class="pl" d="M4 18h11"/><path class="g" d="M18.5 7v22"/><path class="g" d="M24 12l7 6-7 6M24 12l0 12"/>
-          <circle class="gf" cx="24" cy="12" r="2.6"/><circle class="gf" cx="31" cy="18" r="2.6"/><circle class="gf" cx="24" cy="24" r="2.6"/>
-        </svg>
-        <p class="num">04</p>
-        <h3>Der Auftrag endet</h3>
-        <p>Ziel ist nicht die Verlängerung. Was bleibt, sind eine funktionierende Bibliothek, benannte Verantwortliche je Werkzeug und ein Team, das prüfen und weiterentwickeln kann.</p>
-      </article>
-      <article>
-        <svg class="ic" viewBox="0 0 36 36" aria-hidden="true">
-          <circle class="p" cx="18" cy="8" r="3.4"/><path class="g" d="M18 12v12"/>
-          <path class="g" d="M10 26.5h16"/><path class="g" d="M10 26.5v3M26 26.5v3"/>
-        </svg>
-        <p class="num">05</p>
-        <h3>Belege statt Behauptungen</h3>
-        <p>Keine Erfolgsquoten ohne Quelle. Zahlen kommen mit Quelle, Datum und Einschränkung, oder sie kommen nicht. Das gilt für Marktdaten wie für die Wirkung meiner eigenen Arbeit.</p>
-      </article>
-      <article>
-        <svg class="ic" viewBox="0 0 36 36" aria-hidden="true">
-          <path class="g" d="M18 5v9M18 22v9"/><path class="g" d="M6 18h24"/>
-          <circle class="p" cx="9" cy="18" r="3.2"/><circle class="p" cx="27" cy="18" r="3.2"/>
-        </svg>
-        <p class="num">06</p>
-        <h3>Anschlussfähig für IT und Finanzen</h3>
-        <p>Werkzeuge, die niemand freigibt, wirken nicht. Kostenzuordnung je Anwendung, Schwellenwerte statt Einzelfreigaben, klare Verantwortlichkeiten: damit IT und Finanzbereich mitgehen können.</p>
-      </article>
+    <div class="artefact" data-reveal data-artefact>
+      <div class="art-head">
+        <div>
+          <p class="kicker">Artefakt · Beispiel</p>
+          <p class="ti">Transformation Office · Wochenstand KW 34</p>
+        </div>
+        <div class="chips">
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">Alle</button>
+          <button class="chip" type="button" data-filter="critical" aria-pressed="false">Kritisch</button>
+          <button class="chip" type="button" data-filter="week" aria-pressed="false">Diese Woche</button>
+        </div>
+      </div>
+      <div class="thead">
+        <span>Workstream</span><span class="c-land">Land</span>
+        <span>Status</span><span class="r">Wirkung p. a.</span><span></span>
+      </div>
+
+      <div class="tr" data-flags="week" data-open="false">
+        <button class="trow" type="button" aria-expanded="false">
+          <span class="ws">Preis- und Produktarchitektur</span>
+          <span class="land">DE</span>
+          <span class="st"><span class="dot g"></span><span>Grün</span></span>
+          <span class="val g">+3,2 %</span>
+          <span class="mk">+</span>
+        </button>
+        <div class="tdetail" hidden>
+          <div><b>Nächster Schritt</b><p>Freigabe der neuen Modulstruktur im SteerCo am Freitag.</p></div>
+          <div><b>Stand</b><p class="dim">Rating-Faktoren neu geschnitten, Wettbewerbs-Benchmark gegen fünf Anbieter abgeschlossen. Umsetzung in der Linie ab September.</p></div>
+        </div>
+      </div>
+
+      <div class="tr" data-flags="critical week" data-open="false">
+        <button class="trow" type="button" aria-expanded="false">
+          <span class="ws">Schadensteuerung &amp; Recovery</span>
+          <span class="land">NL</span>
+          <span class="st"><span class="dot y"></span><span>Gelb</span></span>
+          <span class="val y">+1,8 %</span>
+          <span class="mk">+</span>
+        </button>
+        <div class="tdetail" hidden>
+          <div><b>Nächster Schritt</b><p>Regressquote je Partner offenlegen, zwei Verträge nachschärfen.</p></div>
+          <div><b>Stand</b><p class="dim">Recovery-Mechanik greift bei zwei von sechs Partnern nicht. Ursache liegt in der Vertragsformulierung, nicht im Prozess.</p></div>
+        </div>
+      </div>
+
+      <div class="tr" data-flags="" data-open="false">
+        <button class="trow" type="button" aria-expanded="false">
+          <span class="ws">Vertriebs- und Kanalmix</span>
+          <span class="land">FR</span>
+          <span class="st"><span class="dot g"></span><span>Grün</span></span>
+          <span class="val g">+2,4 %</span>
+          <span class="mk">+</span>
+        </button>
+        <div class="tdetail" hidden>
+          <div><b>Nächster Schritt</b><p>Kanal-Deckungsbeitrag je Partner in das Monatsreporting heben.</p></div>
+          <div><b>Stand</b><p class="dim">Bancassurance-Kanal wächst zweistellig, Direktkanal stagniert. Steuerungsgröße wurde von Umsatz auf Deckungsbeitrag umgestellt.</p></div>
+        </div>
+      </div>
+
+      <div class="tr" data-flags="critical week" data-open="false">
+        <button class="trow" type="button" aria-expanded="false">
+          <span class="ws">Kostenbasis &amp; Sourcing</span>
+          <span class="land">BE</span>
+          <span class="st"><span class="dot r"></span><span>Rot</span></span>
+          <span class="val r">−0,6 %</span>
+          <span class="mk">+</span>
+        </button>
+        <div class="tdetail" hidden>
+          <div><b>Nächster Schritt</b><p>Eskalation an die Geschäftsführung, Sourcing-Entscheid vorziehen.</p></div>
+          <div><b>Stand</b><p class="dim">Zwei Dienstleisterverträge laufen aus, ohne Nachfolgeentscheidung. Wirkung fällt negativ aus, bis der Entscheid steht.</p></div>
+        </div>
+      </div>
+
+      <div class="tr" data-flags="week" data-open="false">
+        <button class="trow" type="button" aria-expanded="false">
+          <span class="ws">KI-Enablement der Linie</span>
+          <span class="land">Alle</span>
+          <span class="st"><span class="dot g"></span><span>Grün</span></span>
+          <span class="val g">+1,1 %</span>
+          <span class="mk">+</span>
+        </button>
+        <div class="tdetail" hidden>
+          <div><b>Nächster Schritt</b><p>Dritte Trainingswelle terminieren, Skill-Bibliothek freigeben.</p></div>
+          <div><b>Stand</b><p class="dim">Über 100 Mitarbeitende befähigt, 14 wiederverwendbare Methoden im Bestand, Verantwortliche je Artefakt benannt.</p></div>
+        </div>
+      </div>
+
+      <div class="tr" data-flags="" data-open="false">
+        <button class="trow" type="button" aria-expanded="false">
+          <span class="ws">Organisation &amp; Governance</span>
+          <span class="land">Alle</span>
+          <span class="st"><span class="dot y"></span><span>Gelb</span></span>
+          <span class="val y">n. a.</span>
+          <span class="mk">+</span>
+        </button>
+        <div class="tdetail" hidden>
+          <div><b>Nächster Schritt</b><p>Zielorganisation je Land bis KW 38 bestätigen.</p></div>
+          <div><b>Stand</b><p class="dim">Steuerungskadenz steht, Rollen in zwei Ländern noch offen. Board-Reporting läuft seit KW 30 im neuen Format.</p></div>
+        </div>
+      </div>
+      <div class="art-foot">
+        <span class="k">Programmfortschritt</span>
+        <span class="prog" aria-hidden="true"><i></i></span>
+        <span class="pct">62 %</span>
+        <span class="note" data-rows-note data-tpl="{n} von {m} Workstreams sichtbar"></span>
+      </div>
     </div>
 
-    <div class="close">
-      <p>Für den Anfang genügt ein Bereich und ein Aufgabentyp. Sechs bis acht Wochen bis zum belegten Unterschied.</p>
-      <span class="ctat">Sprechen wir über Ihr Programm.</span>
+    <div class="prin" data-reveal>
+      <div><p class="n">01</p><h3>Ergebnisse, keine Empfehlungen</h3><p>Am Ende stehen funktionierende Werkzeuge, gebaut an Ihren echten Fällen — im Einsatz ab der ersten Woche.</p></div>
+      <div><p class="n">02</p><h3>Mit Ihnen, nicht für Sie</h3><p>Ihre Fachleute definieren, was gut ist, und führen bei mindestens einem Werkzeug selbst die Feder.</p></div>
+      <div><p class="n">03</p><h3>Messbar ab Woche eins</h3><p>Vor dem ersten Werkzeug steht die Ausgangsmessung. Erst danach lässt sich der Unterschied belegen.</p></div>
+      <div><p class="n">04</p><h3>Der Auftrag endet</h3><p>Was bleibt: eine funktionierende Bibliothek, benannte Verantwortliche und ein Team, das weiterbaut.</p></div>
     </div>
   </div>
 </section>
 
-<!-- ================= REFERENZEN ================= -->
+<!-- ================= TRACK RECORD ================= -->
 <section class="section dark" id="referenzen">
-  <div class="wrap">
-    <p class="eyebrow">Referenzen: Auswahl nach Leistungsfeldern</p>
+  <div class="wrap" data-refs>
+    <p class="eyebrow">Referenzen</p>
     <h2>Bewiesen in der Verantwortung, <i>nicht auf der Folie.</i></h2>
+    <div class="reffilters">
+      <button class="chip-d" type="button" data-filter="all" aria-pressed="true">Alle</button>
+      <button class="chip-d" type="button" data-filter="Transformation &amp; Carve-out" aria-pressed="false">Transformation &amp; Carve-out</button>
+      <button class="chip-d" type="button" data-filter="KI &amp; Enablement" aria-pressed="false">KI &amp; Enablement</button>
+      <button class="chip-d" type="button" data-filter="M&amp;A &amp; Integration" aria-pressed="false">M&amp;A &amp; Integration</button>
+      <button class="chip-d" type="button" data-filter="Organisation &amp; Governance" aria-pressed="false">Organisation &amp; Governance</button>
+      <button class="chip-d" type="button" data-filter="Strategie &amp; neues Geschäft" aria-pressed="false">Strategie &amp; neues Geschäft</button>
+    </div>
+    <div class="reflist" data-reveal>
 
-    <div class="refgroup" data-reveal><span class="n">01</span><div>
-      <p class="cat">Transformation &amp; Carve-out</p>
-      <div class="ritem"><h4>Aufspaltung des ADAC in das Drei-Säulen-Modell</h4>
-        <p>Projektleitung der operativen und finanziellen Separation in e. V., SE und Stiftung (Oliver Wyman).</p></div>
-      <div class="ritem"><h4>Europaweites Turnaround-Programm, Assistance/Reiseversicherung</h4>
-        <p>Aufbau und Leitung des zentralen Transformation Office über acht Ländergesellschaften: Programm-Governance, Steuerungskadenz mit den Geschäftsführungen, Board-Reporting (2026).</p></div>
-      <div class="ritem"><h4>Senior Advisor eines globalen Strategieberatungsunternehmens</h4>
-        <p>Business Development und Projekt-Delivery im Rahmenvertrag, seit 2024 laufend.</p></div>
-    </div></div>
+      <div class="refitem" data-field="Transformation &amp; Carve-out">
+        <button class="refrow" type="button" aria-expanded="false">
+          <span class="n">01</span>
+          <span class="body"><span class="ti">Aufspaltung des ADAC in das Drei-Säulen-Modell</span><span class="fd">Transformation &amp; Carve-out</span></span>
+          <span class="me">e. V. · SE · Stiftung</span>
+          <span class="mk">+</span>
+        </button>
+        <div class="refdetail" hidden><p>Projektleitung der operativen und finanziellen Separation in e. V., SE und Stiftung (Oliver Wyman).</p></div>
+      </div>
 
-    <div class="refgroup" data-reveal><span class="n">02</span><div>
-      <p class="cat">KI-Transformation &amp; Enablement</p>
-      <div class="ritem"><h4>KI-gestütztes Prozess-Redesign &amp; Entscheider-Reporting</h4>
-        <p>KI-Transformationsprogramme im Konzernumfeld: Prozess-Redesign, interaktives Entscheider-Reporting, wiederverwendbare Methoden-Bibliotheken.</p></div>
-      <div class="ritem"><h4>KI-Upskilling von über 100 Mitarbeitenden</h4>
-        <p>Praxisnahe Trainingsprogramme, Skill-Bibliotheken und Arbeitsstandards; konzipiert und ausgerollt für internationale Teams im Allianz-Konzernumfeld.</p></div>
-    </div></div>
+      <div class="refitem" data-field="Transformation &amp; Carve-out">
+        <button class="refrow" type="button" aria-expanded="false">
+          <span class="n">01</span>
+          <span class="body"><span class="ti">Europaweites Turnaround-Programm, Assistance/Reiseversicherung</span><span class="fd">Transformation &amp; Carve-out</span></span>
+          <span class="me">8 Länder</span>
+          <span class="mk">+</span>
+        </button>
+        <div class="refdetail" hidden><p>Aufbau und Leitung des zentralen Transformation Office über acht Ländergesellschaften: Programm-Governance, Steuerungskadenz mit den Geschäftsführungen, Board-Reporting (2026).</p></div>
+      </div>
 
-    <div class="refgroup" data-reveal><span class="n">03</span><div>
-      <p class="cat">M&amp;A &amp; Integration</p>
-      <div class="ritem"><h4>Verhandlungsführung 51 % ADAC Autoversicherung AG (&gt; €100 Mio.)</h4>
-        <p>Anteilsübertragung von Zurich auf Allianz inkl. Leitung der ersten Post-Merger-Integrationsphase; +100 % Verkaufswachstum im Wechselgeschäft im ersten Jahr.</p></div>
-      <div class="ritem"><h4>Fusion zweier ADAC-Versicherungs-AGs</h4>
-        <p>Zusammenlegung von Schutzbrief- und Rechtsschutz-Versicherungs-AG in kaufmännischer Gesamtverantwortung.</p></div>
-      <div class="ritem"><h4>Due Diligence &amp; Deal-Advisory</h4>
-        <p>Mehrere Buy- und Sell-side-Transaktionen (Oliver Wyman); zuletzt Verhandlungs- und Deal-Mandate in Energie (THG-Quotenvermarktung) und Online-Plattformen (2024–2025).</p></div>
-    </div></div>
+      <div class="refitem" data-field="Transformation &amp; Carve-out">
+        <button class="refrow" type="button" aria-expanded="false">
+          <span class="n">01</span>
+          <span class="body"><span class="ti">Senior Advisor eines globalen Strategieberatungsunternehmens</span><span class="fd">Transformation &amp; Carve-out</span></span>
+          <span class="me">seit 2024</span>
+          <span class="mk">+</span>
+        </button>
+        <div class="refdetail" hidden><p>Business Development und Projekt-Delivery im Rahmenvertrag, laufend.</p></div>
+      </div>
 
-    <div class="refgroup" data-reveal><span class="n">04</span><div>
-      <p class="cat">Organisation &amp; Governance</p>
-      <div class="ritem"><h4>Organisations-Redesign &amp; Produktstrategie</h4>
-        <p>Für einen führenden europäischen Assistance- und Reiseversicherer: Account-Segmentierung, cross-funktionale Teamstrukturen, Steuerungsmodell; Beratung und anschließend Linienverantwortung (2024–2026).</p></div>
-      <div class="ritem"><h4>Aufsichtsrat Arisa Assurances SA &amp; Arisa Ré, Luxemburg</h4>
-        <p>Mandate mit Verantwortung für Outsourcing und Vorsitz des Prüfungsausschusses (2017–2019).</p></div>
-      <div class="ritem"><h4>Steuerungsphilosophien &amp; KPI-Systeme</h4>
-        <p>Governance-Design passend zur Unternehmensstrategie: Zielsysteme, organisatorische Effektivität, strategische Ausrichtung (Mandate seit 2024, u. a. DAX-Konzernumfeld).</p></div>
-      <div class="ritem"><h4>Kaufmännischer Leiter, ADAC Versicherung AG</h4>
-        <p>Unternehmensstrategie, Controlling, Buchhaltung, Beteiligungsmanagement und strategische Projekte mit Prokura; Outsourcing-Vertragsinhaber für HR, Beschaffung, Finanzen und Steuern.</p></div>
-    </div></div>
+      <div class="refitem" data-field="KI &amp; Enablement">
+        <button class="refrow" type="button" aria-expanded="false">
+          <span class="n">02</span>
+          <span class="body"><span class="ti">KI-gestütztes Prozess-Redesign &amp; Entscheider-Reporting</span><span class="fd">KI &amp; Enablement</span></span>
+          <span class="me">Konzernumfeld</span>
+          <span class="mk">+</span>
+        </button>
+        <div class="refdetail" hidden><p>KI-Transformationsprogramme im Konzernumfeld: Prozess-Redesign, interaktives Entscheider-Reporting, wiederverwendbare Methoden-Bibliotheken.</p></div>
+      </div>
 
-    <div class="refgroup" data-reveal><span class="n">05</span><div>
-      <p class="cat">Strategie &amp; neue Geschäftsmodelle</p>
-      <div class="ritem"><h4>Konzernstrategien: Strategie 2022 &amp; ADAC Strategie 2030</h4>
-        <p>Entwicklung der Versicherungsgruppen-Strategie 2022; Entwicklung und gruppenweite Implementierung der ADAC Strategie 2030 inkl. Markenerweiterung in neue Ökosysteme.</p></div>
-      <div class="ritem"><h4>CO₂-Zertifikatehandel für E-Auto-Besitzer</h4>
-        <p>Aufbau des Geschäfts von null: 170.000 Kunden und €100 Mio. Umsatz in den ersten zwölf Monaten, anschließend Ausgründung in eine eigene Rechtseinheit (ADAC).</p></div>
-      <div class="ritem"><h4>Neue Mitgliedschafts- und Serviceangebote</h4>
-        <p>ADAC Premium-Mitgliedschaft (stärkstes Wachstum seit 2021), wallet-basierte digitale Mitgliedskarte mit &gt; 1 Mio. Installationen, Notfall-Schlüsseldienst, Fahrrad-Pannenhilfe.</p></div>
-      <div class="ritem"><h4>Digitale Ökosysteme &amp; Partnerschaften</h4>
-        <p>Connected-Car-Pilot mit 8.000 Testnutzern, ADAC Medical App (Doctolib, Teleclinic u. a.), e-Charge-Partnerschaften mit EnBW und Aral pulse.</p></div>
-    </div></div>
+      <div class="refitem" data-field="KI &amp; Enablement">
+        <button class="refrow" type="button" aria-expanded="false">
+          <span class="n">02</span>
+          <span class="body"><span class="ti">KI-Upskilling internationaler Teams</span><span class="fd">KI &amp; Enablement</span></span>
+          <span class="me">100+ Personen</span>
+          <span class="mk">+</span>
+        </button>
+        <div class="refdetail" hidden><p>Praxisnahe Trainingsprogramme, Skill-Bibliotheken und Arbeitsstandards; konzipiert und ausgerollt im Allianz-Konzernumfeld.</p></div>
+      </div>
+
+      <div class="refitem" data-field="M&amp;A &amp; Integration">
+        <button class="refrow" type="button" aria-expanded="false">
+          <span class="n">03</span>
+          <span class="body"><span class="ti">Verhandlungsführung 51 % ADAC Autoversicherung AG</span><span class="fd">M&amp;A &amp; Integration</span></span>
+          <span class="me">&gt; €100 Mio.</span>
+          <span class="mk">+</span>
+        </button>
+        <div class="refdetail" hidden><p>Anteilsübertragung von Zurich auf Allianz inkl. Leitung der ersten Post-Merger-Integrationsphase; +100 % Verkaufswachstum im Wechselgeschäft im ersten Jahr.</p></div>
+      </div>
+
+      <div class="refitem" data-field="M&amp;A &amp; Integration">
+        <button class="refrow" type="button" aria-expanded="false">
+          <span class="n">03</span>
+          <span class="body"><span class="ti">Fusion zweier ADAC-Versicherungs-AGs</span><span class="fd">M&amp;A &amp; Integration</span></span>
+          <span class="me">2 AGs</span>
+          <span class="mk">+</span>
+        </button>
+        <div class="refdetail" hidden><p>Zusammenlegung von Schutzbrief- und Rechtsschutz-Versicherungs-AG in kaufmännischer Gesamtverantwortung.</p></div>
+      </div>
+
+      <div class="refitem" data-field="Organisation &amp; Governance">
+        <button class="refrow" type="button" aria-expanded="false">
+          <span class="n">04</span>
+          <span class="body"><span class="ti">Aufsichtsrat Arisa Assurances SA &amp; Arisa Ré, Luxemburg</span><span class="fd">Organisation &amp; Governance</span></span>
+          <span class="me">2017–2019</span>
+          <span class="mk">+</span>
+        </button>
+        <div class="refdetail" hidden><p>Mandate mit Verantwortung für Outsourcing und Vorsitz des Prüfungsausschusses.</p></div>
+      </div>
+
+      <div class="refitem" data-field="Organisation &amp; Governance">
+        <button class="refrow" type="button" aria-expanded="false">
+          <span class="n">04</span>
+          <span class="body"><span class="ti">Organisations-Redesign &amp; Produktstrategie</span><span class="fd">Organisation &amp; Governance</span></span>
+          <span class="me">2024–2026</span>
+          <span class="mk">+</span>
+        </button>
+        <div class="refdetail" hidden><p>Für einen führenden europäischen Assistance- und Reiseversicherer: Account-Segmentierung, cross-funktionale Teamstrukturen, Steuerungsmodell; Beratung und anschließend Linienverantwortung.</p></div>
+      </div>
+
+      <div class="refitem" data-field="Organisation &amp; Governance">
+        <button class="refrow" type="button" aria-expanded="false">
+          <span class="n">04</span>
+          <span class="body"><span class="ti">Kaufmännischer Leiter, ADAC Versicherung AG</span><span class="fd">Organisation &amp; Governance</span></span>
+          <span class="me">2017–2019</span>
+          <span class="mk">+</span>
+        </button>
+        <div class="refdetail" hidden><p>Unternehmensstrategie, Controlling, Buchhaltung, Beteiligungsmanagement und strategische Projekte mit Prokura; Outsourcing-Vertragsinhaber für HR, Beschaffung, Finanzen und Steuern.</p></div>
+      </div>
+
+      <div class="refitem" data-field="Strategie &amp; neues Geschäft">
+        <button class="refrow" type="button" aria-expanded="false">
+          <span class="n">05</span>
+          <span class="body"><span class="ti">Konzernstrategien: Strategie 2022 &amp; ADAC Strategie 2030</span><span class="fd">Strategie &amp; neues Geschäft</span></span>
+          <span class="me">gruppenweit</span>
+          <span class="mk">+</span>
+        </button>
+        <div class="refdetail" hidden><p>Entwicklung der Versicherungsgruppen-Strategie 2022; Entwicklung und gruppenweite Implementierung der ADAC Strategie 2030 inkl. Markenerweiterung in neue Ökosysteme.</p></div>
+      </div>
+
+      <div class="refitem" data-field="Strategie &amp; neues Geschäft">
+        <button class="refrow" type="button" aria-expanded="false">
+          <span class="n">05</span>
+          <span class="body"><span class="ti">CO₂-Zertifikatehandel für E-Auto-Besitzer</span><span class="fd">Strategie &amp; neues Geschäft</span></span>
+          <span class="me">€100 Mio. / 12 Mon.</span>
+          <span class="mk">+</span>
+        </button>
+        <div class="refdetail" hidden><p>Aufbau des Geschäfts von null: 170.000 Kunden und €100 Mio. Umsatz in den ersten zwölf Monaten, anschließend Ausgründung in eine eigene Rechtseinheit (ADAC).</p></div>
+      </div>
+
+      <div class="refitem" data-field="Strategie &amp; neues Geschäft">
+        <button class="refrow" type="button" aria-expanded="false">
+          <span class="n">05</span>
+          <span class="body"><span class="ti">Digitale Ökosysteme &amp; Partnerschaften</span><span class="fd">Strategie &amp; neues Geschäft</span></span>
+          <span class="me">&gt; 1 Mio. Installationen</span>
+          <span class="mk">+</span>
+        </button>
+        <div class="refdetail" hidden><p>Wallet-basierte digitale Mitgliedskarte, Connected-Car-Pilot mit 8.000 Testnutzern, e-Charge-Partnerschaften mit EnBW und Aral pulse.</p></div>
+      </div>
+    </div>
+    <p class="refsnote" data-refs-note data-tpl="{n} Referenzen · Auswahl, aufklappbar"></p>
   </div>
 </section>
 
-<!-- ================= PROFIL ================= -->
+<!-- ================= PROFILE ================= -->
 <section class="section" id="profil">
   <div class="wrap">
     <p class="eyebrow">Profil</p>
     <div class="pgrid" data-reveal>
       <img class="portrait" src="marcel-springer.png" alt="Marcel Springer" width="180" height="180">
       <div>
-        <h2>Berater, der Verantwortung &uuml;bernommen hat, <i>auf beiden Seiten des Tisches.</i></h2>
+        <h2>Berater, der Verantwortung übernommen hat, <i>auf beiden Seiten des Tisches.</i></h2>
         <div class="prose">
-          <p>Selbstst&auml;ndiger Senior Advisor in M&uuml;nchen. Seit 2024 eigene Beratungspraxis mit Mandaten in Versicherung/Assistance, Energie, Automotive/Mobility und HR-Transformation: von Vorstandsprojekten im DAX-Konzernumfeld bis zu Verhandlungs- und Workshop-Mandaten.</p>
-          <p>Davor &uuml;ber 20 Jahre in Beratung und Linienverantwortung: elf Jahre Oliver Wyman, acht Jahre ADAC in Direktoren- und kaufm&auml;nnischer Gesamtverantwortung, zuletzt Allianz Partners. Arbeitsschwerpunkt heute: Transformations- und Performance-Programme mit KI-gest&uuml;tzter Delivery: entscheidungsreifes Reporting, hohe Umsetzungsgeschwindigkeit, schlanke Programmstrukturen.</p>
+          <p>Selbstständiger Senior Advisor in München. Seit 2024 eigene Beratungspraxis mit Mandaten in Versicherung/Assistance, Energie, Automotive/Mobility und HR-Transformation: von Vorstandsprojekten im DAX-Konzernumfeld bis zu Verhandlungs- und Workshop-Mandaten.</p>
+          <p>Davor über 20 Jahre in Beratung und Linienverantwortung: elf Jahre Oliver Wyman, acht Jahre ADAC in Direktoren- und kaufmännischer Gesamtverantwortung, zuletzt Allianz Partners. Arbeitsschwerpunkt heute: Transformations- und Performance-Programme mit KI-gestützter Delivery: entscheidungsreifes Reporting, hohe Umsetzungsgeschwindigkeit, schlanke Programmstrukturen.</p>
         </div>
       </div>
     </div>
-
     <div class="cv" data-reveal>
-      <div class="cvrow"><span class="r">Selbstst&auml;ndiger Senior Advisor</span><span class="m">M&uuml;nchen</span><span class="y">seit 2024</span></div>
-      <div class="cvrow"><span class="r">Allianz Partners &middot; Travel</span><span class="m">Beratung &amp; Linienverantwortung</span><span class="y">2024&ndash;2026</span></div>
-      <div class="cvrow"><span class="r">ADAC e.&nbsp;V.</span><span class="m">Direktor Mitgliedschaft, Unternehmensstrategie &amp; Innovation</span><span class="y">2019&ndash;2024</span></div>
-      <div class="cvrow"><span class="r">ADAC Versicherung AG</span><span class="m">Kaufm&auml;nnischer Leiter</span><span class="y">2017&ndash;2019</span></div>
-      <div class="cvrow"><span class="r">Oliver Wyman</span><span class="m">Principal</span><span class="y">2005&ndash;2016</span></div>
-      <div class="cvrow"><span class="r">MBA, Ross School of Business</span><span class="m">University of Michigan &middot; High Distinction</span><span class="y"></span></div>
+      <div class="cvrow"><span class="r">Selbstständiger Senior Advisor</span><span class="m">München</span><span class="y">seit 2024</span></div>
+      <div class="cvrow"><span class="r">Allianz Partners · Travel</span><span class="m">Beratung &amp; Linienverantwortung</span><span class="y">2024–2026</span></div>
+      <div class="cvrow"><span class="r">ADAC e.&nbsp;V.</span><span class="m">Direktor Mitgliedschaft, Unternehmensstrategie &amp; Innovation</span><span class="y">2019–2024</span></div>
+      <div class="cvrow"><span class="r">ADAC Versicherung AG</span><span class="m">Kaufmännischer Leiter</span><span class="y">2017–2019</span></div>
+      <div class="cvrow"><span class="r">Oliver Wyman</span><span class="m">Principal</span><span class="y">2005–2016</span></div>
+      <div class="cvrow"><span class="r">MBA, Ross School of Business</span><span class="m">University of Michigan · High Distinction</span><span class="y"></span></div>
     </div>
   </div>
 </section>
 
-<!-- ================= KONTAKT ================= -->
+<!-- ================= CONTACT ================= -->
 <section class="section-sm" id="kontakt">
   <div class="wrap">
     <div class="contact" data-reveal>
@@ -617,9 +551,7 @@ section[id],div[id]{scroll-margin-top:84px}
         <span>München, Deutschland</span>
       </div>
     </div>
-    <a class="cta" href="mailto:marcel.springer@springer-advisory.de">Gespräch vereinbaren
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
-    </a>
+    <a class="cta" href="mailto:marcel.springer@springer-advisory.de">Gespräch vereinbaren <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
   </div>
 </section>
 
@@ -629,32 +561,14 @@ section[id],div[id]{scroll-margin-top:84px}
     <div class="frow"><span>© 2026 Marcel Springer · springer-advisory.de</span></div>
     <details>
       <summary>Impressum</summary>
-      <div class="legal"><div> <p>Angaben gemäß §&nbsp;5 DDG</p> <p>Marcel Springer<br>Schrämelstraße 182b<br>81247 München<br>E-Mail: marcel.springer@springer-advisory.de</p> <p>Umsatzsteuer-Identifikationsnummer gemäß §&nbsp;27a UStG: DE449694303</p> <p>Verantwortlich im Sinne des §&nbsp;18 Abs.&nbsp;2 MStV: Marcel Springer, Anschrift wie oben.</p> </div></div>
+      <div class="legal"><p>Angaben gemäß §&nbsp;5 DDG</p><p>Marcel Springer<br>Schrämelstraße 182b<br>81247 München<br>E-Mail: marcel.springer@springer-advisory.de</p><p>Umsatzsteuer-Identifikationsnummer gemäß §&nbsp;27a UStG: DE449694303</p><p>Verantwortlich im Sinne des §&nbsp;18 Abs.&nbsp;2 MStV: Marcel Springer, Anschrift wie oben.</p></div>
     </details>
     <details>
       <summary>Datenschutz</summary>
-      <div class="legal"><div> <h4>Verantwortlicher</h4> <p>Marcel Springer, Schrämelstraße 182b, 81247 München, marcel.springer@springer-advisory.de</p> <h4>Hosting</h4> <p>Beim Aufruf dieser Website verarbeitet unser Hosting-Anbieter GitHub, Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, USA (GitHub Pages) automatisch technische Zugriffsdaten (u.&nbsp;a. IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Browser-Typ) in Server-Logfiles. Rechtsgrundlage ist Art.&nbsp;6 Abs.&nbsp;1 lit.&nbsp;f DSGVO (berechtigtes Interesse an sicherem und stabilem Betrieb). Die Logdaten werden nach kurzer Frist gelöscht.</p> <h4>Keine Cookies, kein Tracking</h4> <p>Diese Website setzt keine Cookies, verwendet keine Analyse- oder Tracking-Dienste und lädt keine Inhalte von Drittservern (Schriften werden lokal bereitgestellt).</p> <h4>Kontaktaufnahme</h4> <p>Bei Kontaktaufnahme per E-Mail werden die übermittelten Daten zur Bearbeitung der Anfrage verarbeitet (Art.&nbsp;6 Abs.&nbsp;1 lit.&nbsp;b DSGVO) und gelöscht, sobald sie für diesen Zweck nicht mehr erforderlich sind und keine gesetzlichen Aufbewahrungspflichten bestehen.</p> <h4>Ihre Rechte</h4> <p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit sowie Widerspruch (Art.&nbsp;15–21 DSGVO) und das Recht auf Beschwerde bei einer Aufsichtsbehörde, z.&nbsp;B. dem Bayerischen Landesamt für Datenschutzaufsicht (BayLDA), Ansbach.</p> </div></div>
+      <div class="legal"><h4>Verantwortlicher</h4><p>Marcel Springer, Schrämelstraße 182b, 81247 München, marcel.springer@springer-advisory.de</p><h4>Hosting</h4><p>Beim Aufruf dieser Website verarbeitet unser Hosting-Anbieter GitHub, Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, USA (GitHub Pages) automatisch technische Zugriffsdaten (u.&nbsp;a. IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Browser-Typ) in Server-Logfiles. Rechtsgrundlage ist Art.&nbsp;6 Abs.&nbsp;1 lit.&nbsp;f DSGVO (berechtigtes Interesse an sicherem und stabilem Betrieb). Die Logdaten werden nach kurzer Frist gelöscht.</p><h4>Keine Cookies, kein Tracking</h4><p>Diese Website setzt keine Cookies, verwendet keine Analyse- oder Tracking-Dienste und lädt keine Inhalte von Drittservern (Schriften werden lokal bereitgestellt). Der Reifegrad-Selbsttest rechnet ausschließlich im Browser; es werden keine Antworten übermittelt oder gespeichert.</p><h4>Kontaktaufnahme</h4><p>Bei Kontaktaufnahme per E-Mail werden die übermittelten Daten zur Bearbeitung der Anfrage verarbeitet (Art.&nbsp;6 Abs.&nbsp;1 lit.&nbsp;b DSGVO) und gelöscht, sobald sie für diesen Zweck nicht mehr erforderlich sind und keine gesetzlichen Aufbewahrungspflichten bestehen.</p><h4>Ihre Rechte</h4><p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit sowie Widerspruch (Art.&nbsp;15–21 DSGVO) und das Recht auf Beschwerde bei einer Aufsichtsbehörde, z.&nbsp;B. dem Bayerischen Landesamt für Datenschutzaufsicht (BayLDA), Ansbach.</p></div>
     </details>
   </div>
 </footer>
-
-
-<script>
-/* Original site's scroll script, unchanged. */
-(function(){
-  document.body.classList.add('js');
-  var bar=document.querySelector('[data-progress]');
-  if(bar){addEventListener('scroll',function(){var h=document.documentElement,
-    p=h.scrollTop/(h.scrollHeight-h.clientHeight||1);
-    bar.style.transform='scaleX('+p+')';},{passive:true});}
-  if('IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(es){es.forEach(function(e){
-      if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
-    document.querySelectorAll('[data-reveal]').forEach(function(el){io.observe(el);});
-  }else{
-    document.querySelectorAll('[data-reveal]').forEach(function(el){el.classList.add('in');});
-  }
-})();
-</script>
+<script src="site.js"></script>
 </body>
 </html>
