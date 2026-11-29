@@ -234,6 +234,8 @@ details:not([open])>summary .mk-minus{display:none}
 .span47{font-weight: 500; color: #1f4e46}
 .p47{margin-top: 32px; max-width: 860px; font-size: 16px; line-height: 1.62; color: #4a4c4a}
 .p48{margin-top: 48px; max-width: 860px; font-size: 16px; line-height: 1.62; color: #4a4c4a}
+.rules-head{margin-top:56px;text-wrap:balance}
+.rules-head+.div48{margin-top:20px}
 /* Phone layout: kept at the end so it overrides the base rules above */
 .swipe-hint{display:none}
 @media (max-width:640px){
