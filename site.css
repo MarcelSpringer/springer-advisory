@@ -234,3 +234,16 @@ details:not([open])>summary .mk-minus{display:none}
 .span47{font-weight: 500; color: #1f4e46}
 .p47{margin-top: 32px; max-width: 860px; font-size: 16px; line-height: 1.62; color: #4a4c4a}
 .p48{margin-top: 48px; max-width: 860px; font-size: 16px; line-height: 1.62; color: #4a4c4a}
+/* Phone layout: kept at the end so it overrides the base rules above */
+.swipe-hint{display:none}
+@media (max-width:640px){
+.span26,.span6{flex-basis:100%;text-align:left}
+.span25{text-align:left}
+.div8 .span21{flex:1 1 0;min-width:0}
+.div8 .span8{flex-basis:100%;padding-left:29px}
+.swipe-hint{display:block;margin-top:40px;font-size:13px;color:#5a5d5c}
+.swipe-hint+.div53{margin-top:12px}
+.div54{min-width:780px;grid-template-columns:150px repeat(3,minmax(0,1fr))}
+.div54>:nth-child(4n+1){position:sticky;left:0;z-index:1;box-shadow:1px 0 0 #dcdcd6;padding:16px 10px}
+.div54>:nth-child(4n+1) .p13{font-size:18px;-webkit-hyphens:auto;hyphens:auto}
+}
