@@ -234,6 +234,15 @@ details:not([open])>summary .mk-minus{display:none}
 .span47{font-weight: 500; color: #1f4e46}
 .p47{margin-top: 32px; max-width: 860px; font-size: 16px; line-height: 1.62; color: #4a4c4a}
 .p48{margin-top: 48px; max-width: 860px; font-size: 16px; line-height: 1.62; color: #4a4c4a}
+/* Hero, right column: steps per workflow */
+.hero-aside{flex:1 1 340px;max-width:360px;border-left:1px solid #c8c8c1;padding-left:40px}
+.hero-steps{list-style:none;margin:20px 0 0;padding:0}
+.hero-steps li{display:flex;align-items:baseline;gap:18px;padding:14px 0;border-top:1px solid #dcdcd6;font-size:16px;line-height:1.4}
+.hero-steps li:last-child{border-bottom:1px solid #dcdcd6}
+.hero-steps .n{flex:0 0 24px;font-weight:500;color:#1f4e46;font-variant-numeric:tabular-nums}
+.hero-more{display:inline-block;margin-top:20px;font-size:15px;font-weight:500;color:#1f4e46}
+/* Below 1044px of layout width the column wraps under the text (560 + 80 + 340 + 2 x 32), so the divider goes; 1060 leaves room for a 17px scrollbar */
+@media (max-width:1060px){.hero-aside{border-left:0;padding-left:0}}
 /* Phone layout: kept at the end so it overrides the base rules above */
 .swipe-hint{display:none}
 @media (max-width:640px){
@@ -246,4 +255,5 @@ details:not([open])>summary .mk-minus{display:none}
 .div54{min-width:780px;grid-template-columns:150px repeat(3,minmax(0,1fr))}
 .div54>:nth-child(4n+1){position:sticky;left:0;z-index:1;box-shadow:1px 0 0 #dcdcd6;padding:16px 10px}
 .div54>:nth-child(4n+1) .p13{font-size:18px;-webkit-hyphens:auto;hyphens:auto}
+.hero-aside{max-width:none}
 }
